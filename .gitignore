@@ -1,0 +1,5 @@
+models/
+output/qwen-movie-sft-lora/checkpoint-500
+output/qwen-movie-sft-lora/checkpoint-550
+output/qwen-movie-sft-lora/checkpoint-600
+output/qwen-movie-sft-lora-final
